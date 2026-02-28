@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>משחק סנייק</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>סנייק</h1>
+            <div class="score-container">
+                <span class="score-label">ניקוד: </span>
+                <span id="score">0</span>
+                <span class="score-label" style="margin-right: 15px;">שיא: </span>
+                <span id="high-score">0</span>
+            </div>
+        </div>
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div id="game-over-screen" class="overlay hidden">
+                <h2>המשחק נגמר!</h2>
+                <p>הניקוד שלך: <span id="final-score">0</span></p>
+                <button id="restart-btn">שחק שוב</button>
+            </div>
+            <div id="start-screen" class="overlay">
+                <h2>מוכנים?</h2>
+                <p>השתמשו בחיצים כדי לזוז</p>
+                <button id="start-btn">התחל משחק</button>
+            </div>
+        </div>
+        <div class="controls-hint">
+            <p>השתמשו במקשי החיצים (<kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd> →</kbd>) כדי לשלוט בנחש.</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
